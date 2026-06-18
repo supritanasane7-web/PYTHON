@@ -412,9 +412,16 @@
 # else:
 #         print("you haven't entered any number.")
         
-counter = 0
-while counter < 5:
-        print(counter)
-        counter += 1
-else: 
-        print("else:", counter)
+# counter = 0
+# while counter < 5:
+#         print(counter)
+#         counter += 6
+# else: 
+#         print("else:", counter)
+
+
+                ### commands for the gtihub ### 
+
+# git add *
+# git commit -m "explain the commit here"
+# git puch 
