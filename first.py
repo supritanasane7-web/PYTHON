@@ -425,3 +425,76 @@
 # git add *
 # git commit -m "explain the commit here"
 # git puch 
+
+
+                        ### logical expression ### 
+
+
+
+                        ### LIST ###
+
+# a list is a data set of pythone #
+
+# numbers = []   # declaration
+# numbers = [10, 5 , 7 , 2 ,1] # declaration and initialisation 
+ 
+# print (numbers)
+# print(type(numbers))
+
+# print(numbers[0])
+# print(numbers[1])
+# print(numbers[2])
+# print(numbers[3])
+# print(numbers[4])
+
+# numbers[0] = 100  # watting for element 
+# print(numbers)
+
+# numbers = [ 10, 5, 7, 6, 1]
+# print("orignal list contentes:", numbers) # print orignal list contents
+# numbers[0] = 111
+# print("new list contents:", numbers) # current list contents 
+
+# print("orignal list contents:", numbers) #printing orignal list contents
+# numbers[1] = numbers[4] # copying value of the fifth element to the contents 
+# print("new list contents:", numbers) # printing current list contents 
+
+#                         ### LEN function ### use to difine the length of the list in a ststic or dynamic way 
+
+# print(numbers)
+# print(len(numbers))
+
+#                         ### DEL keyword ### use to delete the list and the any elements of list and code 
+
+# del numbers [1]
+# print(numbers)
+# print(len(numbers))
+
+#                         ### negative indix is legal and very usefull ### 
+#                         # the last element is the frist element in this neg-indix 
+
+# numbers = [111, 7, 5, 1]
+# print(numbers[-1])
+
+# print(numbers[-2])
+# print(numbers[-4])
+# #print(numbers[-5])
+
+# print(numbers[len(numbers) * -1])
+
+
+numbers = [1, 2, 3, 4, 5]
+print("orignal list contents:", numbers) 
+print(len(numbers))
+
+
+del numbers [-1]
+print(numbers)
+print(len(numbers))
+
+hat_list = [1, 2, 3, 4, 5]
+
+var = int(input("enter an integer to replace the middle element:"))
+
+hat_list[int(len(hat_list)//2)] = var
+print(hat_list)
