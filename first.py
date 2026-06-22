@@ -483,18 +483,87 @@
 # print(numbers[len(numbers) * -1])
 
 
-numbers = [1, 2, 3, 4, 5]
-print("orignal list contents:", numbers) 
-print(len(numbers))
+# numbers = [1, 2, 3, 4, 5]
+# print("orignal list contents:", numbers) 
+# print(len(numbers))
 
 
-del numbers [-1]
-print(numbers)
-print(len(numbers))
+# del numbers [-1]
+# print(numbers)
+# print(len(numbers))
 
-hat_list = [1, 2, 3, 4, 5]
+# hat_list = [1, 2, 3, 4, 5]
 
-var = int(input("enter an integer to replace the middle element:"))
+# var = int(input("enter an integer to replace the middle element:"))
 
-hat_list[int(len(hat_list)//2)] = var
-print(hat_list)
+# hat_list[int(len(hat_list)//2)] = var
+# print(hat_list)
+
+
+
+                                ### method of LIST ###
+
+### append ### use to add element 
+
+# list = [5, 6, 3, 4, 7,]
+# print(list)
+# print(f'length of list:{len(list)}')
+# list.append(2)
+# print(list)
+# print(f'length of list:{len(list)}')
+# print(f'who are you{list}')
+
+
+### insert ###
+
+# number = [ 111, 7, 8, 1]
+# print(len(number))
+# print(number)
+
+# number.append(4)
+
+# print(len(number))
+# print(number)
+
+# number.insert(0, 222)
+# print(len(number))
+# print(number)
+ 
+
+# my_list = [1, 2, 3, 4, 5, 6, 7]
+# for count in range(len(my_list)):  
+#         print(my_list[count])
+
+
+
+# my_list=[]
+# for count in range(1, 11):
+#     my_list.append(count)
+# print(my_list)
+
+
+# my_list=[]
+# for count in range(1, 11):
+#     my_list.insert(count, count)
+# print(my_list)
+
+
+### we can also do this while loop ###
+
+# my_list = []
+# count = 1
+# while count<=10:
+#     my_list.append(count)
+#     count += 1
+# print(my_list)
+
+
+
+# my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# for count in range(10):
+#     my_list[count] += 1
+# print(my_list)
+
+# git add *
+# git commit -m "explain the commit here"
+# git puch
