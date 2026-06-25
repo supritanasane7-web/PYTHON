@@ -567,3 +567,40 @@
 # git add *
 # git commit -m "explain the commit here"
 # git puch
+
+
+            ### sorting ###
+
+### booble sorting ###
+
+
+# my_list = [8, 10, 6, 2, 4]
+# print(my_list)
+# for index1 in range(len(my_list)-1):
+#     for index in range(len(my_list)-1):
+#         if(my_list[index] > my_list[index + 1]):
+#             my_list[index], my_list[index + 1] = my_list[index + 1], my_list[index]
+# print(my_list)
+
+
+            ### efishint way of sorting ###
+
+my_list = [8, 10, 6, 2, 4]
+print(my_list)
+count = 0
+for index1 in range(len(my_list)-1):
+    for index in range(len(my_list)-1 - index1):
+        count +=1
+        if(my_list[index] > my_list[index + 1]):
+            my_list[index], my_list[index + 1] = my_list[index + 1], my_list[index]
+print(my_list)
+print ("run time:", count, "times")
+
+'''
+4 => 5th element sorted
+3 => 4th element sorted
+2 => 3th element sorted
+1 => 2th element sorted
+'''
+### we can also incress the number of element in the list for sorting ###
+

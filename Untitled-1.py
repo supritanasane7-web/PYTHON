@@ -16,19 +16,19 @@
 
 
 
-numbers = [1, 2, 3, 4, 5]
-print("orignal list contents:", numbers) 
-print(len(numbers))
+# numbers = [1, 2, 3, 4, 5]
+# print("orignal list contents:", numbers) 
+# print(len(numbers))
 
 
-del numbers [-1]
-print(numbers)
-print(len(numbers))
+# del numbers [-1]
+# print(numbers)
+# print(len(numbers))
 
 
-hat_list = [1, 2, 3, 4, 5]
+# hat_list = [1, 2, 3, 4, 5]
 
-var = int(input("enter an integer to replace the middle element:"))
-hat_list[int(len(hat_list)//2)] = var
-print(hat_list)
+# var = int(input("enter an integer to replace the middle element:"))
+# hat_list[int(len(hat_list)//2)] = var
+# print(hat_list)
 
