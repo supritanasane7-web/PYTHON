@@ -424,7 +424,7 @@
 
 # git add *
 # git commit -m "explain the commit here"
-# git puch 
+# git push 
 
 
                         ### logical expression ### 
@@ -585,16 +585,16 @@
 
             ### efishint way of sorting ###
 
-my_list = [8, 10, 6, 2, 4]
-print(my_list)
-count = 0
-for index1 in range(len(my_list)-1):
-    for index in range(len(my_list)-1 - index1):
-        count +=1
-        if(my_list[index] > my_list[index + 1]):
-            my_list[index], my_list[index + 1] = my_list[index + 1], my_list[index]
-print(my_list)
-print ("run time:", count, "times")
+# my_list = [8, 10, 6, 2, 4]
+# print(my_list)
+# count = 0
+# for index1 in range(len(my_list)-1):
+#     for index in range(len(my_list)-1 - index1):
+#         count +=1
+#         if(my_list[index] > my_list[index + 1]):
+#             my_list[index], my_list[index + 1] = my_list[index + 1], my_list[index]
+# print(my_list)
+# print ("run time:", count, "times")
 
 '''
 4 => 5th element sorted
@@ -603,4 +603,78 @@ print ("run time:", count, "times")
 1 => 2th element sorted
 '''
 ### we can also incress the number of element in the list for sorting ###
+
+# my_list = [8, 10, 6, 2, 4]
+# swapped = True   # its a little fake, we need it to enter the while loop
+# count = 0
+# while swapped:
+#     swapped = False 
+#     for i in range(len(my_list) -1):
+#         count +=1
+#         if my_list [i] > my_list[i + 1]:
+#             swapped = True # swap occurred 
+#             my_list[i], my_list[i + 1] = my_list[i + 1], my_list[i]
+# print(my_list)
+# print("loop are running for:", count, "times")
+
+
+                
+                   ### most efishint way of sorting ###
+
+# my_list = [1, 2, 3, 4, 5]
+# swapped = 0
+# print(my_list)
+# count = 0
+# for index1 in range(len(my_list)-1):
+#     for index in range(len(my_list)-1 - index1):
+#         count +=1
+#         if(my_list[index] > my_list[index + 1]):
+#             my_list[index], my_list[index + 1] = my_list[index + 1], my_list[index]
+#             swapped = 1
+#     if swapped == 0:
+#         break
+
+# print(my_list)
+# print ("run time:", count, "times")
+
+
+                ### most easy way for sorting ###
+
+# my_list = [8, 10, 6, 2, 4]
+# my_list.sort()
+# print(my_list)
+
+
+                ### REVERS THE SORTING ###
+
+
+# list = [5, 3, 1, 2, 4]
+# print(list)
+# list.reverse()
+# print(list)
+
+
+'''
+length = x 
+[ a, b, c, d, e, f, g]
+[ g, f, e, d, c, b, a]
+
+0 -- 1
+1 -- 2
+-1 * (index +1)
+
+[a, b, c, d, e, f, g, h, i, j]
+loop = 5
+a = j
+a =>0 
+j => 9 or -1
+'''
+###print(len(list)//2) [FORMULA]###
+
+list = [8, 10, 6, 2, 4]
+print(list)
+for index in range(len(list)//2):
+    #print(lest(index))
+    list[index], list[(-1 * (index + 1))] = list[(-1 * (index + 1))], list[index]
+print(list)
 
