@@ -571,7 +571,7 @@
 
             ### sorting ###
 
-### booble sorting ###
+### bubble sorting ###
 
 
 # my_list = [8, 10, 6, 2, 4]
@@ -671,10 +671,70 @@ j => 9 or -1
 '''
 ###print(len(list)//2) [FORMULA]###
 
-list = [8, 10, 6, 2, 4]
-print(list)
-for index in range(len(list)//2):
-    #print(lest(index))
-    list[index], list[(-1 * (index + 1))] = list[(-1 * (index + 1))], list[index]
-print(list)
+# list = [8, 10, 6, 2, 4]
+# print(list)
+# for index in range(len(list)//2):
+#     #print(lest(index))
+#     list[index], list[(-1 * (index + 1))] = list[(-1 * (index + 1))], list[index]
+# print(list)
+
+# my_list = [10, 5, 6, 2, 1]
+# del my_list
+# print(my_list)
+
+
+            ### use of in and not ###
+
+# my_list = [10, 5, 6, 12, 1]
+# print(5 in my_list)
+# print(5 not in my_list)
+# print(12 in my_list)
+
+            ### qustion = find largest no. ###
+# my_list = [17, 3, 11, 5, 1, 9, 7, 15, 13]
+# largest = 0
+
+# for index in range(len(my_list)):
+#     if largest < my_list[index]:
+#         largest = my_list[index]
+# print(largest)
+
+
+            ### secound approch for this qustion ###
+
+# my_list = [17, 3, 11, 5, 1, 9, 7, 15, 13]
+# largest = my_list[0]
+
+# for element in my_list:
+#     if largest < element:
+#         largest = element
+# print(largest)
+
+
+            ### qustion = find 5 in list and its index ###
+
+# my_list = [17, 3, 11, 5, 1, 9, 7, 15, 13]
+
+# for index in range(len(my_list)):
+#     if my_list[index] == 5:
+#         print("5 is founf at:", index)
+#         break
+
+
+
+
+a = 20
+b = 30
+# print(a < b and a == 20)
+# print(a > b and a == 20)
+
+# print(a < b or a == 20)
+# print(a > b or a == 20)
+
+# print(not(a < b and a == 20))
+# print(not(a > b and a == 20))
+
+# print(a is b)
+# print(a is not b)
+
 

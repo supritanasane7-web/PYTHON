@@ -32,3 +32,69 @@
 # hat_list[int(len(hat_list)//2)] = var
 # print(hat_list)
 
+
+
+'''Write a program to print the first 10 natural numbers using a while loop. Each number 
+ should be printed on a new line'''
+
+# i = 1
+# while i <= 100:
+#     print(i)
+#     i += 1
+
+'''Write a program to display numbers from -10 to -1 using a for loop.'''
+
+# for i in range(-10, 0)
+#     print(i)
+
+
+'''Practice Problem: Write a program to display a message “Done” after the successful execution of a
+ for loop that iterates from 0 to 4.'''
+
+# for i in range(5):
+#     print(i)
+# else:
+#     print("done")
+
+
+'''Practice Problem: Write a program that accepts a number from the user and calculates the sum of all
+ numbers from 1 up to that number.'''
+
+# n = int(input("enter a number: "))
+# sum = 0
+# for i in range(1, n+1):
+#     sum += i
+# print("sum is :", sum)
+
+
+'''Practice Problem: Create a program that takes an integer and prints its multiplication table from 1 to 10'''
+
+# num = int(input("enter a number: "))
+# for i in range(1, 11):
+#     product = num * i
+#     print(product)
+
+
+'''Practice Problem: Write a program that takes an integer n and prints the cube of every number from 1 to n'''
+
+# n = int(input("enter a number:"))
+# print("cube of input is;", {n ** 3})
+
+
+"""Practice Problem: Given a list of numbers, iterate through it and print numbers that satisfy these conditions:
+
+The number must be divisible by five.
+If the number is greater than 150, skip it and move to the next.
+If the number is greater than 500, stop the loop entirely."""
+
+# numbers = [12, 75, 150, 180, 145, 525, 50]
+# for element in numbers:
+#     if element >500:
+#         break
+#     if element > 150:
+#         continue 
+#     elif element % 5 == 0:
+#         print(element)
+
+
+
