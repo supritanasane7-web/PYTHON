@@ -97,4 +97,49 @@ If the number is greater than 500, stop the loop entirely."""
 #         print(element)
 
 
+# for counter in range(2, 8):
+#     print("the value of counter is currently:", counter)
 
+# for counter in range(2, 8, 3):
+#     print("the value of counter is currently:", counter)
+
+# for counter in range(2, 1):
+#     print("the value of counter is currently:", counter)
+
+# power = 1
+# for expo in range(16):
+#     print("2 raised to the power of", expo, "is", power)
+#     power *= 2
+
+
+# power = 1
+# for expo in range(16):
+#     print("2 raised to the power of", expo, "is", power)
+#     power *= 2
+#     if expo == 7:
+#         break
+
+
+# power = 1
+# for expo in range(16):
+#     if expo == 7:
+#         continue
+#     print("2 raised to the power of", expo, "is", power)
+#     power *= 2
+
+
+# largest_counter = -999999999
+# counter = 0
+
+# while True:
+#     number = int(input("enter a number or -1 to end the program:"))
+#     if number == -1:
+#         break
+#     counter += 1
+#     if number > largest_number:
+#         largest_number = number 
+
+# if counter != 0:
+#     print("the largest number is:", largest_number)
+# else:
+#     print("you haven't entered any number.")

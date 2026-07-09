@@ -738,3 +738,36 @@ b = 30
 # print(a is not b)
 
 
+                        ### replace ###
+
+# print ("text".replace('python','AI'))
+
+                        ### split and join ###
+
+# csv = 'rahul,22,bhopal,engineer'
+# parts = csv.split(',')
+# print("parts:",parts)
+# print(parts[0])
+# rejoined = ' | '.join(parts)
+# print("Rejoined:", rejoined)
+
+
+                        ### cheak content ###
+
+# print('hello123'.isalnum())
+# print('hello123*'.isalpha())
+# print('12345'.isdigit())
+# print('python'.isalpha())
+# print(' '.isspace())
+
+
+
+                                ### start/end cheak ###
+
+email = 'student@gamil.com'
+#a@b.c
+print(email.endswith('.com'))
+
+
+
+
