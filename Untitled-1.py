@@ -143,3 +143,37 @@ If the number is greater than 500, stop the loop entirely."""
 #     print("the largest number is:", largest_number)
 # else:
 #     print("you haven't entered any number.")
+
+
+'''Practice Problem: Given a list of numbers, use a loop to count how many times a specific number (e.g., 10) appears.
+Given Input:
+list1 = [10, 20, 10, 30, 10, 40, 50]
+target = 10'''
+
+# number=[10, 20, 30, 10, 50, 10, 60, 70, 10, 10]
+# target = 10
+# counter = 0
+# for element in number:
+#     if element == target:
+#         counter += 1
+# print(f" the target is {target}: no. of repeated times {counter}")
+
+
+# list1 = [10, 20, 10, 30, 10, 40, 50]
+# target = 10
+# count = 0
+# for element in list1:
+#     if element == target:
+#         count += 1
+# print(f" the target is {target}: no. of repeated times {count}")
+
+
+'''Practice Problem: Given a Python list, use a loop to print only the elements that are located at
+ odd index positions (index 1, 3, 5, etc.).
+
+ Given Input: my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]'''
+
+# list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# for odd_index in range(1, len(list), 2):
+#     print(list[odd_index])
+    

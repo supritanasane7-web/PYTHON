@@ -433,6 +433,9 @@
 
                         ### LIST ###
 
+'''in list i=we use indexing from 0 becouse element hold the address  of the index element and use variable asa a refrance
+the element'''
+
 # a list is a data set of pythone #
 
 # numbers = []   # declaration
@@ -503,7 +506,7 @@
 
                                 ### method of LIST ###
 
-### append ### use to add element 
+### append ### use to add element in the last of the list and also increase the length of the list by 1 ###
 
 # list = [5, 6, 3, 4, 7,]
 # print(list)
@@ -723,9 +726,9 @@ j => 9 or -1
 
 
 
-a = 20
-b = 30
-# print(a < b and a == 20)
+# a = 20
+# b = 30
+# # print(a < b and a == 20)
 # print(a > b and a == 20)
 
 # print(a < b or a == 20)
@@ -764,10 +767,164 @@ b = 30
 
                                 ### start/end cheak ###
 
-email = 'student@gamil.com'
-#a@b.c
-print(email.endswith('.com'))
+# email = 'student@gamil.com'
+# #a@b.c
+# print(email.endswith('.com'))
+
+
+# a =10
+# print ("var a:", a)
+# print("address of var a in integer:" id (a))
+# print("address of var a in hex:", hex(id(a)))
+
+# print(hex(id(number)))
+# print(hex(id(number[0])))
+# print(hex(id(number[1])))
+# print(hex(id(number[2])))
+
+
+
+# list = [5, 4, 6, 3, 8]
+# print(len(list))
+# print(list)
+
+# list.append(7)
+# print(len(list))
+# print(list)
+ 
+# list.insert(0, 222)
+# print(len(list))
+# print(list)
+ 
+
+# list = [1, 2, 3, 4, 5, 6, 7, 8, 90, 10]
+# print(len(list))
+# for index in range(len(list)):
+#     print(list[index])
+
+
+# index = 0
+# while index < len(list):
+#     print(list[index])
+#     index += 1
+
+# list = []
+# for count in range (0, 10):
+#     list.insert(count, count)
+# print(list)
+
+
+# list = []
+# for count in range (0, 10):
+#     list.append(count + 1)
+# print(list)
+
+# my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# for count in range(len(my_list)):
+#     my_list[count]+=1
+# print(my_list)
+
+
+# my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# sum =0
+# for count in range(len(my_list)):
+#     sum += my_list[count]
+# print(sum)
+
+
+
+# my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# index = 0
+# for abc in my_list:
+#     print("my_list[",index, "] => ",abc)
+
+#     index += 1
+
+
+# a = 10
+# b = 20
+
+# print("a:", a)
+# print("b:", b)
+
+# print("---------------")
+
+
+# # b = a
+# # a = b
+
+# # temp = b
+# # b = a
+# # a = temp
+
+# a, b = b, a
+
+# print("a:", a)
+# print("b:", b)
+
+
+# my_list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+
+# print("my_list")
+# # swap - 2nd and 5th values
+
+# my_list[1], my_list[4], = my_list[4], my_list[1]
+# print(my_list)
+
+# list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# list.reverse()
+# print(list)
+
+# list = ["D", "F", "S", "A", "Z"]
+# list.sort()
+# print(list)
+
+# list = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+# new_list = list[-1:1]
+# print(new_list)
+
+
+# list = [0, 5, 6, 3, 7]
+# print(2 in list)
+# print(2 not in list)
+# print(5 in list)
+
+
+'''list = [17, 3, 11, 5, 1, 9, 7, 15, 13]
+
+list =  [17, 3, 11, 5, 1, 9, 7, 15, 13] to find 5'''
+
+
+                        ### list comprehension ### 
+
+# row = []
+# for i in range (8):
+#     row.append("white_pawn")
+# print(row)
 
 
 
 
+# row = ["white_pawn" for i in range(8)]
+# print(row)
+
+
+# squares = [ x ** 2 for x in range(10)]
+# print(squares)
+
+
+# # twos = [2 ** i for i in range(8)]
+# # print(twos)
+
+# [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+# odds = [x for x in squares if x % 2 != 0]
+# print(odds)
+
+
+boards = []
+for i in range(8):
+    row = ["EMPTY" for i in range (8)]
+    boards.append(row)
+print(boards)
+
+                                                
